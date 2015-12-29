@@ -15,6 +15,12 @@ At the moment API allows to receive maximum 5 requests per second from a host.
 * match – `2253112`  
 * detailed player actions in match – `3096798` (матчи с доступной расширенной статистикой)
 
+## i18n
+Available `language` values is  
+Доступные значения параметра `language`  
+* `english` (default)
+* `russian`
+
 ## Ammunition
 Ammunition will be `false` before each patch release because of auto-moving them to inventory.  
 Аммуниция будет иметь значение `false` перед каждой раскаткой игрового патча по причине автоматического перекладывания вещей в инвентарь.
