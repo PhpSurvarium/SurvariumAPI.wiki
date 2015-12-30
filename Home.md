@@ -12,7 +12,7 @@ At the moment API allows to receive maximum 5 requests per second from a host.
 
 ## Oldest available data
 Самые давние данные  
-* match – `2253112`  
+* match – `2253073`  
 * detailed player actions in match – `3096798` (матчи с доступной расширенной статистикой)
 
 ## i18n
