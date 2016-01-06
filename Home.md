@@ -32,3 +32,7 @@ There is no way to fetch players SteamID because of privacy.
 ## Account details
 There is no way to fetch details from forum profiles. Not yet.  
 На данный момент невозможно получить данные из профилей форума. Пока что.
+
+## GetNewMatches
+Returns a hash of `matchId:import_date`, not `matchId:match_start`.
+Возвращает хэш вида `ID_матча:дата_импорта`, а не `ID_матча:дата_начала_матча`.
