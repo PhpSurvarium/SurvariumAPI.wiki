@@ -9,7 +9,7 @@ Errors indicated by response status code >= 400 and JSON error message in body.
 ## RPS (requests per seconds)
 At the moment API allows to receive maximum 30 requests per second from one account. Minimal interval between requests is not less than 20 ms.  
 Test account (test, test) allows to send only 7 request per second for all clients. (Not for every dedicated client).  
-На данный момент API разрешает до 30 запросов в секунду с одного аккаунта. Минимальный интервал между запросами не менее 20мс. 
+На данный момент API разрешает до 30 запросов в секунду с одного аккаунта. Минимальный интервал между запросами не менее 20мс.  
 Тестовый аккаунт позволяет отправлять 7 запросов в секунду для всех клиентов (не для кажого клиента в отдельности). 
 ## Oldest available data
 Самые давние данные  
